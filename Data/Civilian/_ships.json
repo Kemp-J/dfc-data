@@ -1,5 +1,5 @@
 {
-    "SourceVersion": "261104",
+    "SourceVersion": "261201",
     "ShipRules": [
         {
             "Name": "Civilian Transport",
@@ -32,6 +32,7 @@
         "ex7_packet_runner.json",
         "kronos_barge.json",
         "affluence_liner.json",
+        "arv_kepler_9.json",
         "dhtype_penal_transport.json",
         "jahtar_startrader.json",
         "mtype_barge.json",

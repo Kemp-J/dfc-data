@@ -216,6 +216,31 @@
             }
         },
 
+        "ShipLaunchAssetNonFighter": {
+            "description": "A non-fighter launch asset defined on a ship page. As the fleet-level LaunchAssetNonFighter, except Att, Lock, DMG and Type are null where the PDF shows '-'.",
+            "type": "object",
+            "required": ["Load", "Thrust", "Att", "Lock", "DMG", "Type", "Special"],
+            "additionalProperties": false,
+            "properties": {
+                "Load":    { "type": "string" },
+                "Thrust":  { "type": "integer" },
+                "Att":     { "type": ["integer", "null"] },
+                "Lock":    { "oneOf": [{ "$ref": "#/$defs/LockValue" }, { "type": "null" }] },
+                "DMG":     { "type": ["integer", "null"] },
+                "Type":    { "oneOf": [{ "$ref": "#/$defs/WeaponType" }, { "type": "null" }] },
+                "Special": { "type": "array", "items": { "type": "string" } }
+            }
+        },
+
+        "ShipLaunchAsset": {
+            "description": "A launch asset stat line defined on a ship page: a fighter, non-fighter, or targeted type.",
+            "oneOf": [
+                { "$ref": "#/$defs/ShipLaunchAssetNonFighter" },
+                { "$ref": "https://dfc/schemas/fleet/fleet.json#/$defs/LaunchAssetFighter" },
+                { "$ref": "https://dfc/schemas/fleet/fleet.json#/$defs/LaunchAssetTargeted" }
+            ]
+        },
+
         "GroupLimit": {
             "description": "Per-group selection constraints within a systems list.",
             "type": "object",

@@ -1,0 +1,97 @@
+{
+    "Class": "A.R.V. Kepler 9",
+    "Type": "Research Carrier",
+    "Points": 135,
+    "Tonnage": "M",
+    "BaseSize": 40,
+    "Profile": {
+        "Thrust": 8,
+        "Scan": 10,
+        "Sig": 4,
+        "Hull": 11,
+        "ES": "5+",
+        "KS": "5+",
+        "BS": "6+",
+        "G": "1-2",
+        "Special": [
+            "Boardable",
+            "Civilian Transport",
+            "Mercenary (All)"
+        ]
+    },
+    "Weapons": [
+        {
+            "Name": "Deterrence Missiles",
+            "Arc": "F/S",
+            "Att": 4,
+            "Lock": "3+",
+            "DMG": 1,
+            "Type": "K",
+            "Special": [
+                "Close Action"
+            ]
+        },
+        {
+            "Name": "Disruptive Scanning Array",
+            "Arc": "F/S",
+            "Att": 3,
+            "Lock": "3+",
+            "DMG": 0,
+            "Type": "E",
+            "Special": [
+                "Critical-1",
+                "Penetrator",
+                "Status"
+            ]
+        }
+    ],
+    "Load": [
+        {
+            "Load": "Hubble Observation Craft",
+            "Launch": 2,
+            "Special": []
+        }
+    ],
+    "LaunchAssets": [
+        {
+            "Load": "Hubble Observation Craft",
+            "Thrust": 9,
+            "Att": null,
+            "Lock": null,
+            "DMG": null,
+            "Type": null,
+            "Special": [
+                "This Asset counts as a Bomber."
+            ]
+        }
+    ],
+    "Rules": [
+        {
+            "Name": "Hubble Observation Craft",
+            "Text": "When assigning Weapons to targets, if a target is in Orbit and within 9\" of one or more Hubble Observation Craft, instead of their normal effects on Spikes and Signature:\n• Planetary Rings and Micrometeor Clouds have no effect on the target's Spikes and Signature.\n• Ignore the target's Spikes when attacking through Debris Fields.\nYou may remove a Wing of 4 or more Hubble Observation Craft at the end of the Asset Phase to Survey or Assess a Dropsite as if that Wing was a Capital Ship."
+        }
+    ],
+    "UsableIn": [
+        {
+            "Fleet": "*",
+            "Modifiers": [
+                {
+                    "Target": "Special",
+                    "Type": "remove",
+                    "Value": "Boardable"
+                },
+                {
+                    "Target": "Special",
+                    "Type": "remove",
+                    "Value": "Civilian Transport"
+                }
+            ]
+        }
+    ],
+    "KnownShips": [
+        "Attenbourough",
+        "Irwin",
+        "Cousteau"
+    ],
+    "Flavour": "The Asterism Research Corporation operates at the farthest reaches of known space, pushing the boundaries of known stellar sciences. Their Kepler series of research carriers scour the heavens for habitable and exploitable worlds. While expansionism isn't the current purview of the UCM, resistance fleets operating older, more venerable variants of the Kepler series value these ships for their ability to find the rare resources needed to keep ships spaceworthy.\nThe scanning systems on the Kepler series second to none, able to cut through atmosphere, solar storms, and even through ice and oceans. Unfortunately these exemplary scanners are of less use in a fleet support role due to the limited battlenet integration available to these ships. They are unable to transmit useable telemetry data to other ships in the fleet and instead focus their scanning array onto a target, temporarily disrupting internal systems and blinding retaliatory scanners.\nThe more up to date Kepler vessels have hangar bays full of Hubble Observation Craft. Slightly larger than a bomber, these small ships are full to the brim with scanning and computational systems. Wings of these assets are capable of scanning huge swathes of a planet's surface alone, making a small group of Keplers and their observation craft into a powerhouse of planetary surveys."
+}

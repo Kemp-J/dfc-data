@@ -47,6 +47,17 @@
             "Special": []
         }
     ],
+    "LaunchAssets": [
+        {
+            "Load": "Fire Ships",
+            "Thrust": 7,
+            "Att": 4,
+            "Lock": "5+",
+            "DMG": 1,
+            "Type": "K",
+            "Special": []
+        }
+    ],
     "Rules": [
         {
             "Name": "Subservient Mercenaries",
